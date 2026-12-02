@@ -16,6 +16,13 @@
   estimates a risk level and turns the data into statistical reports and charts.
 </p>
 
+## 🚀 Live Demo
+
+Try the deployed Hospital Patient Monitoring and Disease Risk Analysis System:
+
+[**Open the live Streamlit app**](https://hospital-patient-monitoring-system-abtcoyhwvl47d5wveksdtt.streamlit.app/)
+
+The app opens in your browser—no local installation is needed.
 ---
 
 ## Table of contents
@@ -165,7 +172,7 @@ pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-The app opens in your browser at **http://localhost:8501**.
+The app opens in your browser at **https://hospital-patient-monitoring-system-abtcoyhwvl47d5wveksdtt.streamlit.app/**.
 
 > **Windows shortcut:** double-click `1_install.bat` once, then `2_run_app.bat` every time you want to start the app.
 
