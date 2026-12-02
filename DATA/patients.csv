@@ -1,0 +1,31 @@
+patient_id,name,age,gender,blood_group,phone,ward,admission_date,medical_history
+P0001,Mehwish Akhtar,33,Female,A+,0300-5555092,General Ward,2026-11-27,No significant history
+P0002,Naveed Mirza,30,Male,B-,0300-5552506,General Ward,2026-11-26,No significant history
+P0003,Kiran Sheikh,52,Female,O+,0300-5556293,General Ward,2026-11-26,No significant history
+P0004,Sana Chaudhry,35,Female,A+,0300-5559481,General Ward,2026-11-26,No significant history
+P0005,Asma Akhtar,31,Female,O-,0300-5553371,General Ward,2026-11-26,No significant history
+P0006,Sana Mirza,20,Female,B+,0300-5552959,General Ward,2026-11-27,No significant history
+P0007,Nida Raza,20,Female,AB+,0300-5556026,General Ward,2026-11-26,No significant history
+P0008,Iqra Akhtar,45,Female,B-,0300-5558230,General Ward,2026-11-27,No significant history
+P0009,Naveed Raza,20,Male,O-,0300-5558392,General Ward,2026-11-26,No significant history
+P0010,Ali Javed,24,Male,AB-,0300-5556909,General Ward,2026-11-26,No significant history
+P0011,Sana Butt,29,Female,AB-,0300-5558082,General Ward,2026-11-27,No significant history
+P0012,Nida Mirza,56,Female,B-,0300-5553618,Medicine,2026-11-26,Borderline blood pressure
+P0013,Bilal Malik,49,Male,B+,0300-5559145,Medicine,2026-11-26,Borderline blood pressure
+P0014,Asma Sheikh,60,Female,AB-,0300-5552929,Medicine,2026-11-26,Borderline blood pressure
+P0015,Komal Hussain,59,Female,B-,0300-5558046,Cardiology,2026-11-27,Hypertension (on medication)
+P0016,Amna Sheikh,49,Female,AB-,0300-5553518,Cardiology,2026-11-27,Hypertension (on medication)
+P0017,Hamza Hussain,65,Male,A-,0300-5556050,Cardiology,2026-11-26,Hypertension (on medication)
+P0018,Kamran Akhtar,64,Male,O-,0300-5559225,Cardiology,2026-11-27,Hypertension (on medication)
+P0019,Iqra Siddiqui,60,Female,B+,0300-5551538,Cardiology,2026-11-27,Hypertension (on medication)
+P0020,Komal Sheikh,63,Female,AB-,0300-5555512,Cardiology,2026-11-26,"Uncontrolled hypertension, missed medication"
+P0021,Asad Javed,60,Male,A-,0300-5552755,Medicine,2026-11-26,Admitted with fever; on antibiotics
+P0022,Mehwish Iqbal,35,Female,O-,0300-5552706,Medicine,2026-11-27,Admitted with fever; on antibiotics
+P0023,Asad Butt,47,Male,A-,0300-5558122,Medicine,2026-11-27,Admitted with fever; on antibiotics
+P0024,Lubna Chaudhry,64,Female,A-,0300-5555854,ICU,2026-11-27,"Urinary tract infection, diabetes"
+P0025,Amna Siddiqui,64,Female,B-,0300-5559062,Pulmonology,2026-11-27,COPD / chest infection
+P0026,Iqra Qureshi,73,Female,A+,0300-5552863,Pulmonology,2026-11-27,COPD / chest infection
+P0027,Naveed Butt,56,Male,O+,0300-5559134,Pulmonology,2026-11-26,COPD / chest infection
+P0028,Ayesha Abbasi,37,Female,B-,0300-5552858,Medicine,2026-11-26,Dehydration after gastroenteritis
+P0029,Asad Khan,71,Male,A+,0300-5558134,Cardiology,2026-11-27,Slow heart rate under evaluation
+P0030,Imran Rana,66,Male,AB+,0300-5559038,Cardiology,2026-11-26,Slow heart rate under evaluation
