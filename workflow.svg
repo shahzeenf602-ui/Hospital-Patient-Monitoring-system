@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0E7490"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="330" rx="16" fill="#FFFFFF"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#0B3C49">What happens when a reading is recorded</text>
+
+  <g font-size="14" fill="#0B3C49" text-anchor="middle">
+    <!-- 1 -->
+    <rect x="30" y="100" width="150" height="80" rx="12" fill="#E6F4F7" stroke="#0E7490" stroke-width="2"/>
+    <text x="105" y="134" font-weight="700">1. Enter reading</text>
+    <text x="105" y="156" fill="#334155">nurse fills the form</text>
+    <line x1="182" y1="140" x2="214" y2="140" stroke="#0E7490" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <!-- 2 diamond -->
+    <polygon points="290,82 368,140 290,198 212,140" fill="#FFFFFF" stroke="#0E7490" stroke-width="2"/>
+    <text x="290" y="136" font-weight="700">2. Input</text>
+    <text x="290" y="154" font-weight="700">valid?</text>
+    <line x1="290" y1="200" x2="290" y2="244" stroke="#DC2626" stroke-width="2.5" marker-end="url(#r)"/>
+    <text x="304" y="226" font-size="13" fill="#DC2626" text-anchor="start">No</text>
+    <rect x="215" y="248" width="150" height="54" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="290" y="272" font-weight="700" fill="#991B1B">Show error</text>
+    <text x="290" y="291" font-size="12" fill="#991B1B">nothing is saved</text>
+    <line x1="370" y1="140" x2="402" y2="140" stroke="#0E7490" stroke-width="2.5" marker-end="url(#a)"/>
+    <text x="386" y="124" font-size="13" fill="#0E7490">Yes</text>
+
+    <!-- 3 -->
+    <rect x="406" y="100" width="150" height="80" rx="12" fill="#E6F4F7" stroke="#0E7490" stroke-width="2"/>
+    <text x="481" y="134" font-weight="700">3. Save</text>
+    <text x="481" y="156" fill="#334155">to vitals.csv</text>
+    <line x1="558" y1="140" x2="590" y2="140" stroke="#0E7490" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <!-- 4 -->
+    <rect x="594" y="100" width="150" height="80" rx="12" fill="#E6F4F7" stroke="#0E7490" stroke-width="2"/>
+    <text x="669" y="134" font-weight="700">4. Check</text>
+    <text x="669" y="156" fill="#334155">all 4 vital signs</text>
+    <line x1="746" y1="140" x2="778" y2="140" stroke="#0E7490" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <!-- 5 -->
+    <rect x="782" y="100" width="130" height="80" rx="12" fill="#E6F4F7" stroke="#0E7490" stroke-width="2"/>
+    <text x="847" y="134" font-weight="700">5. Risk level</text>
+    <text x="847" y="156" fill="#334155">Low / Med / High</text>
+    <line x1="914" y1="140" x2="946" y2="140" stroke="#0E7490" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <!-- 6 -->
+    <rect x="950" y="100" width="130" height="80" rx="12" fill="#0B3C49"/>
+    <text x="1015" y="134" font-weight="700" fill="#FFFFFF">6. Show result</text>
+    <text x="1015" y="156" fill="#CFE8EE">+ update reports</text>
+  </g>
+  <text x="406" y="232" font-size="13" fill="#64748B">patient_data.add_reading()</text>
+  <text x="594" y="232" font-size="13" fill="#64748B">analysis.check_reading()</text>
+  <text x="930" y="232" font-size="13" fill="#64748B">dashboard &amp; statistics</text>
+  <text x="930" y="250" font-size="13" fill="#64748B">recalculate automatically</text>
+</svg>
